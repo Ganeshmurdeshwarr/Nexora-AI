@@ -38,6 +38,11 @@ const availableTools = [
     description: "Create and manage events in your Google Calendar, including setting reminders and notifications.",
   },
   {
+    id: "list_calendar_events",
+    name: "List Calendar Events",
+    description: "View events from your connected Google Calendar.",
+  },
+  {
     id: "image_analyze",
     name: "Analyze Image",
     description: "Analyze image to identify objects, text, and other visual elements and answers questions about the image.",
