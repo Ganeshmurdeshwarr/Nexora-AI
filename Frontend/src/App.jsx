@@ -51,7 +51,36 @@ function App() {
   }, []);
 
     if (loading) {
-    return <div>Checking authentication...</div>;
+    return  <main
+        className="relative flex min-h-screen w-full flex-col items-center justify-center overflow-hidden bg-[radial-gradient(ellipse_80%_60%_at_50%_0%,#2b2f3a_0%,#191b21_55%,#121317_100%)] px-4 text-white"
+        aria-busy="true"
+        aria-live="polite"
+      >
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_center,transparent_40%,rgba(0,0,0,0.35)_100%)]"
+        />
+
+        <div className="relative z-10 flex w-full max-w-sm flex-col items-center text-center">
+          <img
+            src={infinityLogo}
+            alt=""
+            className="size-20 rounded-3xl object-cover shadow-[0_10px_40px_rgba(255,255,255,0.12)]"
+          />
+          <h1 className="mt-5 text-3xl font-semibold tracking-tight text-zinc-100">
+            Nexora AI
+          </h1>
+
+          <div
+            className="mt-9 h-1.5 w-full overflow-hidden rounded-full bg-white/15"
+            role="progressbar"
+            aria-label="Restoring your session"
+          >
+            <div className="h-full w-1/3 animate-pulse rounded-full bg-zinc-100" />
+          </div>
+          <p className="mt-4 text-sm text-zinc-400">Restoring your session…</p>
+        </div>
+      </main>
   }
 
 
