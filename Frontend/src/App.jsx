@@ -12,6 +12,8 @@ import { chat } from "./features/chat";
 import {  setAgents, setAgentsLoading } from "./redux/agentSlice";
 import { getAllAgent } from "./features/agents/agentApi";
 import Pricing from "./pages/Pricing";
+import infinityLogo from "@/assets/Infinity Logo.png";
+
 
 function App() {
   const dispatch = useDispatch();
